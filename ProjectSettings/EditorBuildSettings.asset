@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menus.unity
+    guid: 18c481f7e6f68c84099ef65b5dd4731a
+  - enabled: 1
+    path: Assets/Scenes/OpcionJugar.unity
+    guid: 56d84715724bd444b83ba573bac520ed
+  - enabled: 1
+    path: Assets/Scenes/Audio.unity
+    guid: 8657e2af93bbbdd4590006f79bdcfa1d
+  - enabled: 1
+    path: Assets/Scenes/Video.unity
+    guid: b329e585c8457524587f99a465bb6af2
+  - enabled: 1
+    path: Assets/Scenes/Controles.unity
+    guid: 8cc2ea5a90686c44da3f2cb8e3652efd
+  - enabled: 1
+    path: Assets/Scenes/Social.unity
+    guid: a4330ce4a44937d4bba761f574f04c42
+  - enabled: 1
+    path: Assets/Scenes/Creditos.unity
+    guid: 868661241b4d77a499b083f7d0310a6a
+  - enabled: 1
+    path: Assets/Scenes/NuevaPartida.unity
+    guid: e068804eecd78704bbe4996d7dca0ce1
+  - enabled: 1
+    path: Assets/Scenes/CargarPartida.unity
+    guid: ad9c4e9533163a24b867a537fb805ed1
+  - enabled: 1
+    path: Assets/Scenes/PrimerNivel.unity
+    guid: c269f78c608f3b644bd685ccc14168ca
+  - enabled: 1
+    path: Assets/Scenes/SegundoNivel.unity
+    guid: f5a3beedf6b32cb49b1938769e65a1a6
+  - enabled: 1
+    path: Assets/Scenes/FinNivel.unity
+    guid: 4f02db9a18d071b40ba0be422448ad22
+  m_configObjects: {}
